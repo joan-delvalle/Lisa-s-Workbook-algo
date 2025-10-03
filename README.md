@@ -1,1 +1,1 @@
-# Lisa-s-Workbook-algo
+# Lisa-s-Workbook-algo This program counts special problems in a workbook, where a problem is special if its number matches the page number it appears on. It iterates through all problems, increments the page number after every `k` problems (or at the last problem of a chapter), and keeps track of how many special problems occur.
